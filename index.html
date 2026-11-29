@@ -1,0 +1,141 @@
+
+<html>
+<head>
+<link rel="alternate" type="application/rss+xml" title="the underground garden" href="rss.xml" />
+<link rel="stylesheet" type="text/css" href="css.css"/>
+<link rel="preload" href="data/hack-regular.woff" as="font" type="font/woff" crossorigin />
+<link rel="preload" href="data/hack-sharppc3k.woff" as="font" type="font/woff" crossorigin />
+<link rel="preload" href="data/hack-ibmcga2y.woff" as="font" type="font/woff" crossorigin />
+<meta property="og:title" content="giddyEgghead" />
+<meta property="og:type" content="website" />
+<meta property="og:description" content="giddyEgghead">
+<meta property="og:image" content="x"/>
+<meta property="og:image:type" content="image/gif" />
+<meta property="og:image:width" content="258" />
+<meta property="og:image:height" content="258" />
+<title>msx</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+</head>
+<style>
+body {
+    image-rendering:pixelated;
+	background-image: url("https://files.catbox.moe/gqn8xr.png");
+	background-size:cover;
+    background-position:right;
+	background-attachment: fixed;
+	background-color:#f4f4f4;
+	color:#181818;
+	font-family: hack, monospace;
+	font-size:14px;
+	padding:0px;
+    line-height:1.25;
+    overflow:hidden;
+}
+
+.box {
+    color:#181818;
+    width:400px;
+    background-color:#f4f4f4;
+    padding:12px;
+    outline: 2px dashed #181818;
+    outline-offset:-4px;
+    margin:auto;
+    position:relative;
+}
+
+.head {
+    position:absolute;
+    background-image: url("/data/landing/hello.png");
+    background-size:100% 100%;
+    width:564px;
+    height:84px;
+    top:14px;
+    left:14px;
+}
+
+.foot {
+    image-rendering:smooth;
+    position:absolute;
+    background-image: url("/data/landing/icon.png");
+    width:526px;
+    height:67px;
+    bottom:14px;
+    right:14px;
+}
+
+.enter {
+    font-family:elegant, monospace;
+    font-weight:normal;
+    font-size:58px;
+    color:#f4f4f4;
+    position:relative;
+    text-align:center;
+    background-color:#181818;
+    width:270px;
+    margin:auto;
+    height:64px;
+    top:-6px;
+    transform: rotate(2deg);
+    letter-spacing:8px;
+    border: solid 2px #181818;
+}
+
+.enter a{
+    all:unset;
+    left:4px;
+    bottom:6px;
+    position:relative;
+    cursor:crosshair;
+}
+
+.enter:hover{
+    animation:jitter 0.8s steps(1,end) infinite;
+    text-shadow:2px 2px 0px #fff;
+    color:#181818;
+    background-color:#f4f4f4;
+    border: solid 2px #f4f4f4;
+    border-image: url("data/ants.gif") 1 repeat;
+}
+
+.container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:500px;
+    transform:translate(-50%,-50%);
+}
+
+@keyframes jitter
+		{
+		0%	{ transform: skew(-7deg) translate(0px, 0px) scalex(1) scaley(1.03) rotate(0deg);}
+		10%	{ transform: skew(0.3deg) translate(-1px, 0px) scalex(1.07) scaley(1) rotate(0deg); }
+		20%	{ transform: skew(2deg) translate(3px, 0px) scalex(1) scaley(1) rotate(0deg); }
+		30%	{ transform: skew(0deg) translate(0px, 2px) scalex(1.08) scaley(1) rotate(0deg); }
+		40%	{ transform: skew(-0.5deg) translate(1px, -5px) scalex(1) scaley(1.004) rotate(0deg); }
+		50%	{ transform: skew(-0.5deg) translate(0px, 0px) scalex(1.1) scaley(1) rotate(0deg); }
+		60%	{ transform: skew(0deg) translate(-3px, 0px) scalex(1) scaley(1) rotate(0deg); }
+		70%	{ transform: skew(0.5deg) translate(-1px, -4px) scalex(0.95) scaley(1) rotate(0deg); }
+		80%	{ transform: skew(3deg) translate(3px, 0px) scalex(1) scaley(1.03) rotate(0deg); }
+		90%	{ transform: skew(1deg) translate(0px, 0px) scalex(1.08) scaley(1) rotate(0deg); }
+		100%	{ transform: skew(-0.5deg) translate(1px, 5px) scalex(1) scaley(1.12) rotate(0deg); }
+		}
+
+</style>
+<body>
+
+<div class="head"></div>
+<div class="foot"></div>
+
+<div class="container">
+<div style="outline-style: solid; outline-width: 4px; border-style: solid; border-color: rgb(128, 128, 128); outline-color: #c0c0c0;" class="box">
+<p><b style="font-family: 'Archivo Black', sans-serif;">this site uses a little bit of everything</b></p>
+
+<p><b style="font-family: 'Archivo Black', sans-serif; background-color: rgb(255, 255, 255); color: rgb(79, 79, 79);">while this page will work in most browsers, firefox/chrome (or a fork of them) is recommended. this page is designed for desktop viewing basically.</b></p>
+
+<p><b style="font-family: 'Archivo Black', sans-serif; color: rgb(85, 85, 85);">this site is intended for 16+ audiences.</b></p>
+</div>
+<div style="outline-style: solid; outline-width: 4px; border-color: #808080; color: #ffffff; background-color: #f4f4f4;" class="enter"><a href="home.html"><b style="font-family: 'Archivo Black', sans-serif; background-color: rgb(192, 192, 192); border-color: rgb(128, 128, 128);">ENTER</b></a></div>
+<div>
+
+</body>
+</html>
